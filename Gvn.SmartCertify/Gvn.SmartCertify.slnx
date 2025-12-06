@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Gvn.SmartCertify.API/Gvn.SmartCertify.API.csproj" />
+  <Project Path="Gvn.SmartCertify.Application/Gvn.SmartCertify.Application.csproj" />
+  <Project Path="Gvn.SmartCertify.ApplicationContracts/Gvn.SmartCertify.ApplicationContracts.csproj" />
+  <Project Path="Gvn.SmartCertify.Domain/Gvn.SmartCertify.Domain.csproj" />
+  <Project Path="Gvn.SmartCertify.DomainShared/Gvn.SmartCertify.DomainShared.csproj" />
+  <Project Path="Gvn.SmartCertify.Infrastructure/Gvn.SmartCertify.Infrastructure.csproj" />
+</Solution>
